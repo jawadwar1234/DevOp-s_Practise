@@ -1,0 +1,22 @@
+Assignment 1
+
+Use Version Control System for a document/program (check in / check out/
+update / pull / push modifications, create tags / branches)
+
+You should be able to use: (https://dzone.com/articles/top-20-git-commands-with-examples)
+
+git config
+
+git init
+
+git add
+
+git commit
+
+git status
+
+git clone
+
+git push
+
+git pull
