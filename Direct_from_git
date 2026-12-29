@@ -20,3 +20,6 @@ git clone
 git push
 
 git pull
+
+
+#Keeps track of multiple versions of code, documents, scripts etc. Reverting back to earlier version is possible.
