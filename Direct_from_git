@@ -16,6 +16,7 @@ git pull
 
 #Keeps track of multiple versions of code, documents, scripts etc. Reverting back to earlier version is possible.
 
+<<<<<<< Updated upstream
 Assignment 2
 
 JUnit and VSCode
@@ -30,3 +31,6 @@ At the end of this assignment, you will be able to:
 
 
 
+=======
+my new line
+>>>>>>> Stashed changes
