@@ -6,20 +6,27 @@ update / pull / push modifications, create tags / branches)
 You should be able to use: (https://dzone.com/articles/top-20-git-commands-with-examples)
 
 git config
-
 git init
-
 git add
-
 git commit
-
 git status
-
 git clone
-
 git push
-
 git pull
 
-
 #Keeps track of multiple versions of code, documents, scripts etc. Reverting back to earlier version is possible.
+
+Assignment 2
+
+JUnit and VSCode
+
+At the end of this assignment, you will be able to:
+1. use JUnit testing framework
+2. write automated test cases for java programs
+3. execute test cases multiple times
+4. catch errors in java programs, if any.
+
+
+
+
+
